@@ -1,0 +1,6 @@
+{
+  "name": "Cinderworks",
+  "description": "An incremental foundry and tactical expedition game where you automate industrial production, forge gear, battle frontier horrors, and recover rare relics to ascend impossible structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
